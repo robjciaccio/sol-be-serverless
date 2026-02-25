@@ -1,0 +1,40 @@
+{
+  "name": "sol-be-serverless",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robjciaccio/sol-be-serverless.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/robjciaccio/sol-be-serverless/issues"
+  },
+  "homepage": "https://github.com/robjciaccio/sol-be-serverless#readme",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.4.0",
+    "@as-integrations/express4": "^1.1.2",
+    "@prisma/client": "^7.4.1",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "graphql": "^16.13.0",
+    "prisma": "^7.4.1"
+  }
+}
